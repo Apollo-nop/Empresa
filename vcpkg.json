@@ -1,0 +1,26 @@
+{
+  "name": "html-web-project",
+  "version": "1.0.0",
+  "description": "A web application built with HTML, CSS, and JavaScript",
+  "homepage": "https://github.com/username/html-project-name",
+  "license": "MIT",
+  "dependencies": [],
+  "features": {
+    "minify": {
+      "description": "Minify HTML, CSS, and JavaScript files for production",
+      "dependencies": []
+    },
+    "sass": {
+      "description": "Compile Sass/SCSS files to CSS",
+      "dependencies": []
+    },
+    "typescript": {
+      "description": "Compile TypeScript files to JavaScript",
+      "dependencies": []
+    },
+    "pwa": {
+      "description": "Generate Progressive Web App manifest and service worker",
+      "dependencies": []
+    }
+  }
+}

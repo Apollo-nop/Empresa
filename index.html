@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apollo Web</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="logo-loader">
+                <svg viewBox="0 0 100 100" class="logo-svg">
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="#ffd700" stroke-width="3"/>
+                    <path d="M30 50 L45 65 L70 35" fill="none" stroke="#ffd700" stroke-width="3"/>
+                </svg>
+            </div>
+            <div class="loading-text">Carregando...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo">
+                    
+                    <span class="brand-text">APOLLO</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#portfolio" class="nav-link">Projetos</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Olá, eu sou Gabriel</span>
+                        <span class="title-name">Desenvolvedor Web</span>
+                        <span class="title-subtitle">Criando experiências digitais incríveis</span>
+                    </h1>
+                    <p class="hero-description">
+                        Especialista em desenvolvimento web moderno, criando soluções inovadoras 
+                        com HTML, CSS, JavaScript e frameworks modernos.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" id="https://github.com/Apollo-nop">
+                            <i class="fab fa-github"></i>
+                            Git Hub
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fab fa-linkedin"></i>
+                            Linkedin
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="floating-elements">
+                            <div class="floating-element element-1"><i class="fab fa-github"></i></div>
+                            <div class="floating-element element-2"><i class="fas fa-envelope"></i></div>
+                            <div class="floating-element element-3"><i class="fab fa-js"></i></div>
+                            <div class="floating-element element-4"><i class="fab fa-react"></i></div>
+                            <div class="floating-element element-5"><i class="fab fa-node-js"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <p class="section-subtitle">Conheça um pouco da minha história e paixão pela tecnologia</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Desenvolvedor Web Apaixonado</h3>
+                        <p>
+                            Com mais de 5 anos de experiência em desenvolvimento web, tenho trabalhado 
+                            em projetos diversos, desde landing pages simples até aplicações web complexas. 
+                            Minha paixão é transformar ideias em realidade através de código limpo e eficiente.
+                        </p>
+                        <p>
+                            Especializo-me em tecnologias modernas como React, Vue.js, Node.js e sempre 
+                            busco aprender novas ferramentas e frameworks para entregar as melhores soluções.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projetos Concluídos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1+</span>
+                                <span class="stat-label">Anos de Experiência</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Satisfação do Cliente</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Projetos</h2>
+                    <p class="section-subtitle">Alguns dos meus projetos recentes</p>
+                </div>
+                <div class="portfolio-filter">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="html"><i class="fab fa-html5"></i> HTML</button>
+                    <button class="filter-btn" data-filter="java"><i class="fab fa-java"></i> Java</button>
+                    <button class="filter-btn" data-filter="php"><i class="fab fa-php"></i> PHP</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="html">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>E-commerce Platform</h3>
+                                <p>Plataforma completa de e-commerce com React e Node.js</p>
+                                <div class="portfolio-links">
+                                    <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="html">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Dashboard Analytics</h3>
+                                <p>Dashboard interativo para análise de dados</p>
+                                <div class="portfolio-links">
+                                    <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="java">
+                        <div class="portfolio-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Angry Birds</h3>
+                                <p>Joguinho do passaro estilingue</p>
+                                <div class="portfolio-links">
+                                    <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Entre em Contato</h2>
+                    <p class="section-subtitle">Vamos trabalhar juntos em seu próximo projeto</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>go325489@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Telefone</h3>
+                                <p>+55 (69) 99205-9334</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Localização</h3>
+                                <p>Porto Velho, RO - Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Assunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg viewBox="0 0 100 100" class="logo-svg">
+                            <circle cx="50" cy="50" r="40" fill="none" stroke="#ffd700" stroke-width="3"/>
+                            <path d="M30 50 L45 65 L70 35" fill="none" stroke="#ffd700" stroke-width="3"/>
+                        </svg>
+                        <span class="brand-text">Apollo</span>
+                    </div>
+                    <p>"Faça como um programador. Quando tudo está errado e confuso, pare tudo vá tomar um café e volte depois."</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#portfolio">Projetos</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/Apollo-nop" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/ApoloArtemis1" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/oapolobrasil/" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Portfólio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
