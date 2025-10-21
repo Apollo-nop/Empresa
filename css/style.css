@@ -222,6 +222,8 @@ body {
     list-style: none;
     gap: 2rem;
     align-items: center;
+    margin-left: auto;
+    margin-right: 0;
 }
 
 .nav-link {
@@ -547,6 +549,26 @@ body {
 /* Section Styles */
 section {
     padding: 5rem 0;
+}
+
+/* Section Divider */
+.section-divider {
+    height: 4px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    margin: 0;
+    position: relative;
+}
+
+.section-divider::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 100%;
+    background: var(--primary-color);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
 }
 
 .section-header {
